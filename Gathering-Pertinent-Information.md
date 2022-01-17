@@ -1,1 +1,0 @@
-Gathering Pertinrnt INformatiom
