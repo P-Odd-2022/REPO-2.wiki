@@ -25,4 +25,7 @@
    According to pugh chart model/design 1 seems to be reliable due to efficiency of  cost, easily available exterior, material and good quality display.
 * Cost: Affordable components within the budgets and easy availability of material
 * Efficiency: Easily playable, simple rules.
-* Occupies less space. 
+* Occupies less space.
+   
+Therefore design 1 is our selected design.
+# Selected Design: Not Pinball 
